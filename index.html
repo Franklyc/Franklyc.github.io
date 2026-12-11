@@ -1,294 +1,166 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Lingyun Chen - Ph.D. Student in Computer Engineering NC State University. Research in MCMC, Distributed Optimization, and Generative AI.">
-    <meta name="keywords" content="Lingyun Chen, NC State, Computer Engineering, MCMC, Generative AI, Distributed Optimization">
-    <meta name="author" content="Lingyun Chen">
-    <!-- Open Graph -->
-    <meta property="og:title" content="Lingyun Chen - Ph.D. Student in Computer Engineering">
-    <meta property="og:description" content="Research in MCMC, Distributed Optimization, and Generative AI at NC State University.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://franklyc.github.io">
-    <title>Lingyun Chen - Ph.D. Student in Computer Engineering</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lingyun Chen · Monte Carlo sampling at NC State University</title>
+<meta name="description" content="Ph.D. student in Computer Engineering at NC State University. I study Markov chain Monte Carlo (MCMC). How much of its past does a sampler need to remember to give us better estimates?">
+<meta name="author" content="Lingyun Chen">
+<meta property="og:title" content="Lingyun Chen · Research and publications">
+<meta property="og:description" content="I study Markov chain Monte Carlo (MCMC). How much of its past does a sampler need to remember to give us better estimates?">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(localStorage.getItem('mode')==='dark')document.documentElement.dataset.mode='dark'}catch(e){}</script>
+<script src="assets/site.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Lingyun Chen", "alternateName": "陈凌云", "email": "lchen47@ncsu.edu", "jobTitle": "Ph.D. student in Computer Engineering", "affiliation": {"@type": "CollegeOrUniversity", "name": "NC State University", "url": "https://www.ncsu.edu/"}, "sameAs": ["https://github.com/Franklyc", "https://www.linkedin.com/in/lingyun--chen"]}</script>
 </head>
-<body>
-    <nav class="navbar" aria-label="Main navigation">
-        <div class="nav-content">
-            <div class="logo">LC</div>
-            <div class="nav-links">
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About</a>
-                <a href="#resume">Resume</a>
-                <a href="#projects">Projects</a>
-                <a href="#publications">Publications</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </nav>
-
-    <section id="home" class="hero" aria-label="Hero section">
-        <div class="hero-content">
-            <h1 class="animate-text">Lingyun Chen</h1>
-            <p class="typewriter-text"><span id="typewriter"></span><span class="cursor">|</span></p>
-            <div class="hero-buttons">
-                <a href="#contact" class="btn primary">Get in Touch</a>
-                <a href="#projects" class="btn secondary">View Research</a>
-            </div>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/lingyun--chen" target="_blank" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:lychen5464@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                <a href="https://github.com/Franklyc" target="_blank" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse"></div>
-            <p>Scroll to explore</p>
-        </div>
-    </section>
-
-    <section id="about" class="about" aria-label="About me">
-        <div class="section-content">
-            <h2>About Me</h2>
-            <div class="stats-container">
-                <div class="stat-item">
-                    <span class="stat-number" data-target="2">0</span>
-                    <span class="stat-label">Publications</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number" data-target="3">0</span>
-                    <span class="stat-label">Internships</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number" data-target="4">0</span>
-                    <span class="stat-label">Years in Research</span>
-                </div>
-            </div>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p>I am a Ph.D. student in Computer Engineering at <strong>North Carolina State University (NCSU)</strong>, working under the supervision of <strong>Dr. Do Young Eun</strong>. My research interests lie at the intersection of applied probability and machine learning, with a specific focus on <strong>Markov Chain Monte Carlo (MCMC)</strong>, <strong>Distributed Optimization</strong>, and <strong>Generative AI</strong>.</p>
-                    <p>Prior to joining NCSU, I earned my M.S. in Computer Engineering from <strong>NYU Tandon School of Engineering</strong>. I am passionate about leveraging theoretical insights to build scalable AI systems and solve complex network challenges.</p>
-                </div>
-                <div class="skills">
-                    <h3>Research & Technical Skills</h3>
-                    <div class="skill-tags">
-                        <span>MCMC Methods</span>
-                        <span>Generative AI</span>
-                        <span>Distributed Optimization</span>
-                        <span>Graph Analysis</span>
-                        <span>PyTorch</span>
-                        <span>LLMs</span>
-                        <span>Federated Learning</span>
-                        <span>Python</span>
-                        <span>Computer Vision</span>
-                        <span>C/C++</span>
-                        <span>MATLAB</span>
-                        <span>Docker</span>
-                        <span>AWS</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="resume" class="resume" aria-label="Resume">
-        <div class="section-content">
-            <h2>Resume</h2>
-            <div class="resume-grid">
-                <div class="experience">
-                    <h3>Academic & Work Experience</h3>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <h4>North Carolina State University</h4>
-                            <p>Graduate Research Assistant</p>
-                            <p class="date">Aug 2025 - Present</p>
-                            <ul>
-                                <li>Conducting research on MCMC algorithms, distributed optimization, and large-scale network modeling under Dr. Do Young Eun.</li>
-                                <li>Investigating sampling techniques for Generative AI and graph-based learning systems.</li>
-                            </ul>
-                        </div>
-                        <div class="timeline-item">
-                            <h4>North Carolina State University</h4>
-                            <p>Teaching Assistant (ECE 209)</p>
-                            <p class="date">Aug 2025 - Present</p>
-                            <ul>
-                                <li>Assisting in "Computer Systems Programming," covering C/C++, assembly language, and system-level programming concepts.</li>
-                            </ul>
-                        </div>
-
-                        <div class="timeline-item">
-                            <h4>BioMap</h4>
-                            <p>Algorithm Intern, AI Engine R&D</p>
-                            <p class="date">Dec 2024 - Jan 2026</p>
-                            <ul>
-                                <li>Contributed to the Xtrimo DNA pre-training model (BERT-based) by implementing the Masked Language Model (MLM) component.</li>
-                                <li>Designed automated Python AI pipelines for DNA sequence data processing and model evaluation.</li>
-                            </ul>
-                        </div>
-                        <div class="timeline-item">
-                            <h4>AdaSeco</h4>
-                            <p>AI Engineer, Chatbot Development</p>
-                            <p class="date">Jul 2024 - Sep 2024</p>
-                            <ul>
-                                <li>Developed a customer support chatbot using LLMs and Retrieval Augmented Generation (RAG).</li>
-                                <li>Optimized chatbot response time, reducing average latency by 30%.</li>
-                            </ul>
-                        </div>
-                        <div class="timeline-item">
-                            <h4>Wissee Inc</h4>
-                            <p>AI Engineer, Graphic Generation</p>
-                            <p class="date">May 2024 - Aug 2024</p>
-                            <ul>
-                                <li>Developed AIGC models (SDXL, ComfyUI) to generate clothing patterns based on social media trends.</li>
-                                <li>Built a pattern database with MySQL and integrated Elasticsearch for efficient semantic search.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education">
-                    <h3>Education</h3>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <h4>North Carolina State University</h4>
-                            <p>Ph.D. in Computer Engineering</p>
-                            <p class="date">Aug 2025 - Present</p>
-                        </div>
-                        <div class="timeline-item">
-                            <h4>New York University</h4>
-                            <p>M.S. in Computer Engineering</p>
-                            <p>GPA: 3.7/4.0</p>
-                            <p class="date">Sep 2023 - May 2025</p>
-                        </div>
-                        <div class="timeline-item">
-                            <h4>University of Kentucky</h4>
-                            <p>Exchange Program (Electrical Engineering)</p>
-                            <p>GPA: 3.56/4.0 (Dean's List)</p>
-                            <p class="date">Aug 2021 - Jun 2022</p>
-                        </div>
-                        <div class="timeline-item">
-                            <h4>Beijing University of Technology</h4>
-                            <p>B.S. in Electronic Science and Technology</p>
-                            <p class="date">Sep 2019 - Jul 2023</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="projects" aria-label="Featured projects">
-        <div class="section-content">
-            <h2>Featured Projects</h2>
-            <div class="project-grid">
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>MCMC Simulation Framework</h3>
-                        <p>Developing Python-based simulations for Metropolis-Adjusted Langevin Algorithm (MALA) and other advanced sampling techniques to analyze convergence rates in high-dimensional spaces.</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>NumPy</span>
-                            <span>MCMC</span>
-                            <span>Probability Theory</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>Speech Transcript Analysis Framework</h3>
-                        <p>Developed a PyQt6 desktop application providing a GUI for real-time speech transcript processing and generating summaries via LLMs, with bilingual support.</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>PyQt6</span>
-                            <span>LLMs</span>
-                            <span>RAG</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>Federated Learning with Imbalanced Data</h3>
-                        <p>Investigated non-IID data distributions in FL, evaluating resampling techniques to improve model accuracy and fairness metrics across distributed nodes.</p>
-                        <div class="project-tags">
-                            <span>Federated Learning</span>
-                            <span>PyTorch</span>
-                            <span>Optimization</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>Automatic Labyrinth Localization</h3>
-                        <p>Applied YOLOv7 deep learning object detection model to localize complex structures within temporal bone CT scan images.</p>
-                        <div class="project-tags">
-                            <span>YOLOv7</span>
-                            <span>Computer Vision</span>
-                            <span>Medical Imaging</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="publications" class="publications" aria-label="Publications">
-        <div class="section-content">
-            <h2>Publications</h2>
-            <div class="publication-list">
-                <div class="publication-item">
-                    <h3>Implementing and Evaluating Simple Resampling Techniques in Federated Learning for Imbalanced Data</h3>
-                    <p>The 6th International Conference on Computing and Data Science (CONF-CDS 2024)</p>
-                    <p>September 12, 2024. Portsmouth, UK</p>
-                    <a href="https://doi.org/10.54254/2755-2721/86/20241578" target="_blank" class="publication-link">View Publication</a>
-                </div>
-                <div class="publication-item">
-                    <h3>Detection of Marine Chemical Pollution Based on Image Processing and Machine Learning</h3>
-                    <p>Proceedings of the 2022 6th International Conference on Electronic Information Technology and Computer Engineering (EITCE'22)</p>
-                    <a href="https://doi.org/10.1145/3573428.3573785" target="_blank" class="publication-link">View Publication</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact" aria-label="Contact information">
-        <div class="section-content">
-            <h2>Get in Touch</h2>
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <a href="mailto:lychen5464@gmail.com">lychen5464@gmail.com</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
-                        <a href="https://www.linkedin.com/in/lingyun--chen" target="_blank">linkedin.com/in/lingyun--chen</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <p>Raleigh, North Carolina</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="footer-content">
-            <p>&copy; 2026 Lingyun Chen. All rights reserved.</p>
-            <button class="back-to-top" aria-label="Back to top">
-                <i class="fas fa-arrow-up"></i>
-            </button>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<body id="home">
+<a class="skip" href="#publications">Skip to publications</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#home" aria-label="Lingyun Chen home"><img src="assets/mark.svg" alt="" width="43" height="41"><span>Lingyun Chen</span></a>
+  <nav aria-label="Main">
+    <a class="about-link" href="#about" aria-current="location">About</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a id="resume" href="Lingyun-Chen-CV.pdf" target="_blank" rel="noopener" aria-label="CV (PDF, opens in a new tab)">CV</a>
+  </nav>
+  <button id="theme" class="square" aria-label="Switch to dark mode" title="Toggle color theme" hidden><svg class="icon moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20.7 14.2A9 9 0 0 1 9.8 3.3a9 9 0 1 0 10.9 10.9Z"/></svg><svg class="icon sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+</div></header>
+<main class="wrap">
+  <section id="about" aria-label="About Lingyun Chen">
+    <div class="intro">
+      <h1>Lingyun Chen <span lang="zh-Hans">陈凌云</span></h1>
+      <p>I’m a Ph.D. student in Computer Engineering at <a href="https://www.ncsu.edu/">NC State University</a>, advised by <a href="https://dyeun.wordpress.ncsu.edu/">Prof. Do Young Eun</a>.</p>
+      <p>I study Markov chain Monte Carlo (MCMC). How much of its past does a sampler need to remember to give us better estimates?</p>
+      <div class="contact" id="contact">
+        <div class="email"><a href="mailto:lchen47@ncsu.edu"><svg class="icon mail" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2.1" y="4.4" width="19.8" height="15.2" rx="2.7"/><path d="m3 6 9 7 9-7"/></svg>lchen47@ncsu.edu</a><button data-copy="email" aria-label="Copy email address" class="square" title="Copy email" hidden><svg class="icon copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8.5" y="8.5" width="12" height="13" rx="2"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H5A1.5 1.5 0 0 0 3.5 4v10A1.5 1.5 0 0 0 5 15.5h.5"/></svg></button></div>
+        <a href="https://github.com/Franklyc"><svg class="icon git" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .75a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.56l-.02-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.76 2.7 1.25 3.35.95.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a11.1 11.1 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.73.81 1.18 1.85 1.18 3.11 0 4.42-2.7 5.39-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .75Z"/></svg> GitHub</a><a href="https://www.linkedin.com/in/lingyun--chen"><svg class="icon linkedin_icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M4 1.5h16.1a2.4 2.4 0 0 1 2.4 2.4v16.2a2.4 2.4 0 0 1-2.4 2.4H3.9a2.4 2.4 0 0 1-2.4-2.4V3.9A2.4 2.4 0 0 1 4 1.5ZM5 9h3v10H5zM6.5 4a1.8 1.8 0 1 0 .01 3.6A1.8 1.8 0 0 0 6.5 4ZM10 9h3v1.4c1-1.7 2.6-1.75 3.05-1.75 3.4 0 3.95 2.1 3.95 4.9V19h-3.1v-5c0-1.05 0-2.6-1.74-2.6-1.96 0-2.01 1.65-2.01 2.55V19H10Z"/></svg> LinkedIn</a>
+      </div>
+    </div>
+    <figure class="sampler">
+      <div class="frame">
+        <img src="assets/density.svg" alt="Density contours of a distribution with two peaks" width="540" height="320">
+        <canvas width="1080" height="640" aria-label="A simulated Markov chain exploring two peaks. The orange dot marks the current position."></canvas>
+      </div>
+      <figcaption>
+        <button id="replay" hidden><svg class="icon play" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3.9a1 1 0 0 1 1.5-.86l13 8.1a1 1 0 0 1 0 1.72l-13 8.1A1 1 0 0 1 6 20.1Z" stroke="none" fill="currentColor"/></svg><span>Replay</span></button>
+        <button id="experiment" hidden><span>Metropolis sampling</span><svg class="icon info" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M12 11v5m0-9v.4"/></svg></button>
+        <noscript>Two peaks of a Gaussian mixture</noscript>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="block" id="publications">
+    <div class="heading"><h2>Publications</h2>
+      <div class="filters" role="group" aria-label="Show publications" hidden>
+        <button id="featured" aria-pressed="true">Selected</button><button id="all" aria-pressed="false">All (4)</button>
+      </div>
+    </div>
+    <div class="papers">
+    <article class="paper" id="ga-srmc">
+      <img src="assets/geometry.svg" width="256" height="184" alt="">
+      <div><div class="byline"><span class="venue">NeurIPS 2026</span><span class="format">Poster</span></div>
+        <h3><a href="https://arxiv.org/pdf/2611.08909">Geometry-Aware Score-Repellent Monte Carlo</a></h3>
+        <p class="authors">Jie Hu, <strong>Lingyun Chen</strong>, Do Young Eun</p>
+        <p class="summary">We adapt the strength of repulsion to the shape of the distribution, so a sampler can handle steep and flat directions differently.</p>
+        <div class="resources"><a class="" href="https://arxiv.org/pdf/2611.08909"><svg class="icon pdf" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M13 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9l-7-7ZM13 2v7h7M8 13h8m-8 4h6"/></svg>PDF</a><a class="" href="https://arxiv.org/abs/2611.08909"><svg class="icon link" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m10 14 4-4m-6.4 1.1-2.8 2.8a4.45 4.45 0 1 0 6.3 6.3l3.2-3.2m2.1-4.1 2.8-2.8a4.45 4.45 0 1 0-6.3-6.3L9.7 7"/></svg>arXiv</a><a class="cite" href="bib/ga-srmc.bib"><svg class="icon bibtex" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 3H7a2 2 0 0 0-2 2v4a3 3 0 0 1-3 3 3 3 0 0 1 3 3v4a2 2 0 0 0 2 2h2m6-18h2a2 2 0 0 1 2 2v4a3 3 0 0 0 3 3 3 3 0 0 0-3 3v4a2 2 0 0 1-2 2h-2"/></svg>BibTeX</a></div>
+        <template>@inproceedings{ga-srmc,
+  title = {{Geometry-Aware Score-Repellent Monte Carlo}},
+  author = {Hu, Jie and Chen, Lingyun and Eun, Do Young},
+  year = {2026},
+  booktitle = {Advances in Neural Information Processing Systems},
+  eprint = {2611.08909},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2611.08909}
+}
+</template>
+      </div>
+    </article>
+    <article class="paper" id="srmc">
+      <img src="assets/history.svg" width="256" height="184" alt="">
+      <div><div class="byline"><span class="venue">ICML 2026</span><span class="format"><svg class="icon star" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="m12 1 3.1 7 7.5.8-5.5 5.3 1.6 7.4-6.7-3.7L5.3 21.5l1.6-7.4-5.5-5.3L9 8Z"/></svg>Spotlight</span></div>
+        <h3><a href="https://arxiv.org/pdf/2604.22948">Score-Repellent Monte Carlo: Toward Efficient Non-Markovian Sampler with Constant Memory in General State Spaces</a></h3>
+        <p class="authors">Jie Hu, <strong>Lingyun Chen</strong>, Geeho Kim, Jinyoung Choi, Bohyung Han, Do Young Eun</p>
+        <p class="summary">We summarize past samples with a running average of gradients. This helps the sampler avoid redundant visits without storing the full trajectory.</p>
+        <div class="resources"><a class="" href="https://arxiv.org/pdf/2604.22948"><svg class="icon pdf" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M13 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9l-7-7ZM13 2v7h7M8 13h8m-8 4h6"/></svg>PDF</a><a class="" href="https://proceedings.mlr.press/v306/hu26g.html"><svg class="icon link" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m10 14 4-4m-6.4 1.1-2.8 2.8a4.45 4.45 0 1 0 6.3 6.3l3.2-3.2m2.1-4.1 2.8-2.8a4.45 4.45 0 1 0-6.3-6.3L9.7 7"/></svg>Proceedings</a><a class="cite" href="bib/srmc.bib"><svg class="icon bibtex" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 3H7a2 2 0 0 0-2 2v4a3 3 0 0 1-3 3 3 3 0 0 1 3 3v4a2 2 0 0 0 2 2h2m6-18h2a2 2 0 0 1 2 2v4a3 3 0 0 0 3 3 3 3 0 0 0-3 3v4a2 2 0 0 1-2 2h-2"/></svg>BibTeX</a></div>
+        <template>@inproceedings{srmc,
+  title = {{Score-Repellent Monte Carlo: Toward Efficient Non-Markovian Sampler with Constant Memory in General State Spaces}},
+  author = {Hu, Jie and Chen, Lingyun and Kim, Geeho and Choi, Jinyoung and Han, Bohyung and Eun, Do Young},
+  year = {2026},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  series = {Proceedings of Machine Learning Research},
+  volume = {306},
+  pages = {44653--44704},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v306/hu26g.html}
+}
+</template>
+      </div>
+    </article>
+    <article class="paper compact" id="resampling" data-extra>
+      <div class="byline"><span class="venue">CONF-CDS 2024</span><span class="format"></span></div>
+      <div>
+        <h3><a href="https://ace.ewaoa.com/article/view/14755">Implementing and Evaluating Simple Resampling Techniques in Federated Learning for Imbalanced Data</a></h3>
+        <p class="authors"><strong>Lingyun Chen</strong></p>
+        <p class="summary">I compared three ways to rebalance medical data across ten simulated clients in a federated learning system.</p>
+        <div class="resources"><a class="" href="https://ace.ewaoa.com/article/view/14755"><svg class="icon link" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m10 14 4-4m-6.4 1.1-2.8 2.8a4.45 4.45 0 1 0 6.3 6.3l3.2-3.2m2.1-4.1 2.8-2.8a4.45 4.45 0 1 0-6.3-6.3L9.7 7"/></svg>Article</a><a class="cite" href="bib/resampling.bib"><svg class="icon bibtex" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 3H7a2 2 0 0 0-2 2v4a3 3 0 0 1-3 3 3 3 0 0 1 3 3v4a2 2 0 0 0 2 2h2m6-18h2a2 2 0 0 1 2 2v4a3 3 0 0 0 3 3 3 3 0 0 0-3 3v4a2 2 0 0 1-2 2h-2"/></svg>BibTeX</a></div>
+        <template>@article{resampling,
+  title = {{Implementing and Evaluating Simple Resampling Techniques in Federated Learning for Imbalanced Data}},
+  author = {Chen, Lingyun},
+  year = {2024},
+  journal = {Applied and Computational Engineering},
+  volume = {86},
+  pages = {151--159},
+  doi = {10.54254/2755-2721/86/20241578},
+  url = {https://ace.ewaoa.com/article/view/14755}
+}
+</template>
+      </div>
+    </article>
+    <article class="paper compact" id="marine" data-extra>
+      <div class="byline"><span class="venue">EITCE 2022</span><span class="format"></span></div>
+      <div>
+        <h3><a href="https://doi.org/10.1145/3573428.3573785">Detection of Marine Chemical Pollution Based on Image Processing and Machine Learning</a></h3>
+        <p class="authors"><strong>Lingyun Chen</strong>, Mingjie Gao, Langyu Wang, Chuhan Xue</p>
+        <p class="summary">We studied how to identify chemical pollution in marine environments using image processing and machine learning.</p>
+        <div class="resources"><a class="" href="https://doi.org/10.1145/3573428.3573785"><svg class="icon link" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m10 14 4-4m-6.4 1.1-2.8 2.8a4.45 4.45 0 1 0 6.3 6.3l3.2-3.2m2.1-4.1 2.8-2.8a4.45 4.45 0 1 0-6.3-6.3L9.7 7"/></svg>DOI</a><a class="cite" href="bib/marine.bib"><svg class="icon bibtex" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 3H7a2 2 0 0 0-2 2v4a3 3 0 0 1-3 3 3 3 0 0 1 3 3v4a2 2 0 0 0 2 2h2m6-18h2a2 2 0 0 1 2 2v4a3 3 0 0 0 3 3 3 3 0 0 0-3 3v4a2 2 0 0 1-2 2h-2"/></svg>BibTeX</a></div>
+        <template>@inproceedings{marine,
+  title = {{Detection of Marine Chemical Pollution Based on Image Processing and Machine Learning}},
+  author = {Chen, Lingyun and Gao, Mingjie and Wang, Langyu and Xue, Chuhan},
+  year = {2022},
+  booktitle = {Proceedings of the 2022 6th International Conference on Electronic Information Technology and Computer Engineering},
+  pages = {1755--1764},
+  doi = {10.1145/3573428.3573785},
+  url = {https://doi.org/10.1145/3573428.3573785}
+}
+</template>
+      </div>
+    </article></div>
+    <div class="pub-bottom"><a href="publications.bib" download><svg class="icon download" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> Download all BibTeX</a></div>
+  </section>
+  <section class="block" id="projects">
+    <div class="heading"><h2>Projects</h2></div>
+    <div class="projects"><article class="project"><h3><a href="https://github.com/Franklyc/Hallucination-Direction-Ablation">Hallucination Direction Ablation</a></h3><p>A study of how removing a direction from the weights of Qwen3-4B affects factual accuracy on TruthfulQA.</p><a class="repo" href="https://github.com/Franklyc/Hallucination-Direction-Ablation"><svg class="icon git" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .75a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.56l-.02-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.76 2.7 1.25 3.35.95.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a11.1 11.1 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.73.81 1.18 1.85 1.18 3.11 0 4.42-2.7 5.39-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .75Z"/></svg>View on GitHub</a></article><article class="project"><h3><a href="https://github.com/Franklyc/Transcript-companion">Transcript Companion</a></h3><p>A bilingual Python and PyQt6 app for turning meeting transcripts into summaries with a choice of language models.</p><a class="repo" href="https://github.com/Franklyc/Transcript-companion"><svg class="icon git" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .75a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.56l-.02-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.76 2.7 1.25 3.35.95.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a11.1 11.1 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.73.81 1.18 1.85 1.18 3.11 0 4.42-2.7 5.39-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .75Z"/></svg>View on GitHub</a></article></div>
+  </section>
+</main><template id="bio-text">Lingyun Chen is a Ph.D. student in Computer Engineering at North Carolina State University, advised by Do Young Eun. Chen studies how Monte Carlo samplers can use past samples to improve estimation with limited memory. Before joining NC State, Chen earned an M.S. in Computer Engineering at New York University.</template>
+<footer class="wrap">
+  <span>Lingyun Chen <span class="dot">·</span> Raleigh, NC</span>
+  <div><button id="bio" hidden><svg class="icon copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8.5" y="8.5" width="12" height="13" rx="2"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H5A1.5 1.5 0 0 0 3.5 4v10A1.5 1.5 0 0 0 5 15.5h.5"/></svg> Short bio</button><a href="Lingyun-Chen-CV.pdf" download><svg class="icon download" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> CV (PDF)</a></div>
+</footer>
+<dialog id="text-dialog" aria-labelledby="dialog-label">
+  <div class="heading"><h2 id="dialog-label">BibTeX</h2><button class="square close" aria-label="Close"><svg class="icon close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+  <pre tabindex="0" id="export"></pre>
+  <div class="actions"><button class="primary" data-copy="export"><svg class="icon copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8.5" y="8.5" width="12" height="13" rx="2"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H5A1.5 1.5 0 0 0 3.5 4v10A1.5 1.5 0 0 0 5 15.5h.5"/></svg> Copy</button><a id="bib-link" href="publications.bib" download><svg class="icon download" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> Download .bib</a></div>
+</dialog>
+<dialog id="lab" aria-labelledby="lab-title">
+  <div class="heading"><h2 id="lab-title">How far should a sampler jump?</h2><button class="square close" aria-label="Close"><svg class="icon close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+  <p>Each step proposes a random jump. The sampler always accepts a move to higher density. It sometimes accepts a move to lower density, which lets it cross between peaks.</p>
+  <div class="frame"><img src="assets/density.svg" alt="" width="540" height="320"><canvas width="1080" height="640" aria-label="One chain simulated at the selected jump scale"></canvas></div>
+  <div class="controls"><label for="scale">Jump scale <output for="scale" id="scale-label"></output></label><input type="range" id="scale" min="4" max="140" step="2" value="34"><button id="random"><svg class="icon refresh" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 3v6h6M3.8 9a8.5 8.5 0 1 1 0 6"/></svg> New run</button></div>
+  <p class="readout" aria-live="polite"></p>
+  <p class="hint">Try small jumps, then large ones. Small jumps can keep the chain near one peak. Large jumps often land in unlikely places and get rejected. The same random draws are reused until you choose New run.</p>
+  <p class="note">Random-walk Metropolis on a Gaussian mixture. This teaching example uses no history feedback. The papers below explore what changes when we add it.</p>
+</dialog>
+<div id="notice" role="status"></div>
 </body>
 </html>

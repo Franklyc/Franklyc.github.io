@@ -1,0 +1,170 @@
+{
+  "name": "Lingyun Chen",
+  "chinese": "陈凌云",
+  "email": "lchen47@ncsu.edu",
+  "github": "https://github.com/Franklyc",
+  "linkedin": "https://www.linkedin.com/in/lingyun--chen",
+  "location": "Raleigh, NC",
+  "school": "NC State University",
+  "school_url": "https://www.ncsu.edu/",
+  "advisor": "Do Young Eun",
+  "advisor_url": "https://dyeun.wordpress.ncsu.edu/",
+  "role": "Ph.D. student in Computer Engineering",
+  "focus": "I study Markov chain Monte Carlo (MCMC). How much of its past does a sampler need to remember to give us better estimates?",
+  "bio": "Lingyun Chen is a Ph.D. student in Computer Engineering at North Carolina State University, advised by Do Young Eun. Chen studies how Monte Carlo samplers can use past samples to improve estimation with limited memory. Before joining NC State, Chen earned an M.S. in Computer Engineering at New York University.",
+  "papers": [
+    {
+      "id": "ga-srmc",
+      "selected": true,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "format": "Poster",
+      "title": "Geometry-Aware Score-Repellent Monte Carlo",
+      "authors": [
+        "Jie Hu",
+        "Lingyun Chen",
+        "Do Young Eun"
+      ],
+      "summary": "We adapt the strength of repulsion to the shape of the distribution, so a sampler can handle steep and flat directions differently.",
+      "figure": "geometry.svg",
+      "pdf": "https://arxiv.org/pdf/2611.08909",
+      "url": "https://arxiv.org/abs/2611.08909",
+      "label": "arXiv",
+      "bib": {
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "eprint": "2611.08909",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "srmc",
+      "selected": true,
+      "year": 2026,
+      "venue": "ICML",
+      "format": "Spotlight",
+      "title": "Score-Repellent Monte Carlo: Toward Efficient Non-Markovian Sampler with Constant Memory in General State Spaces",
+      "authors": [
+        "Jie Hu",
+        "Lingyun Chen",
+        "Geeho Kim",
+        "Jinyoung Choi",
+        "Bohyung Han",
+        "Do Young Eun"
+      ],
+      "summary": "We summarize past samples with a running average of gradients. This helps the sampler avoid redundant visits without storing the full trajectory.",
+      "figure": "history.svg",
+      "pdf": "https://arxiv.org/pdf/2604.22948",
+      "url": "https://proceedings.mlr.press/v306/hu26g.html",
+      "label": "Proceedings",
+      "bib": {
+        "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+        "series": "Proceedings of Machine Learning Research",
+        "volume": "306",
+        "pages": "44653--44704",
+        "publisher": "PMLR"
+      }
+    },
+    {
+      "id": "resampling",
+      "selected": false,
+      "year": 2024,
+      "venue": "CONF-CDS",
+      "title": "Implementing and Evaluating Simple Resampling Techniques in Federated Learning for Imbalanced Data",
+      "authors": [
+        "Lingyun Chen"
+      ],
+      "summary": "I compared three ways to rebalance medical data across ten simulated clients in a federated learning system.",
+      "url": "https://ace.ewaoa.com/article/view/14755",
+      "label": "Article",
+      "bib": {
+        "journal": "Applied and Computational Engineering",
+        "volume": "86",
+        "pages": "151--159",
+        "doi": "10.54254/2755-2721/86/20241578"
+      }
+    },
+    {
+      "id": "marine",
+      "selected": false,
+      "year": 2022,
+      "venue": "EITCE",
+      "title": "Detection of Marine Chemical Pollution Based on Image Processing and Machine Learning",
+      "authors": [
+        "Lingyun Chen",
+        "Mingjie Gao",
+        "Langyu Wang",
+        "Chuhan Xue"
+      ],
+      "summary": "We studied how to identify chemical pollution in marine environments using image processing and machine learning.",
+      "url": "https://doi.org/10.1145/3573428.3573785",
+      "label": "DOI",
+      "bib": {
+        "booktitle": "Proceedings of the 2022 6th International Conference on Electronic Information Technology and Computer Engineering",
+        "pages": "1755--1764",
+        "doi": "10.1145/3573428.3573785"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "title": "Hallucination Direction Ablation",
+      "type": "Course project",
+      "url": "https://github.com/Franklyc/Hallucination-Direction-Ablation",
+      "description": "A study of how removing a direction from the weights of Qwen3-4B affects factual accuracy on TruthfulQA."
+    },
+    {
+      "title": "Transcript Companion",
+      "type": "Desktop app",
+      "url": "https://github.com/Franklyc/Transcript-companion",
+      "description": "A bilingual Python and PyQt6 app for turning meeting transcripts into summaries with a choice of language models."
+    }
+  ],
+  "education": [
+    [
+      "North Carolina State University",
+      "Ph.D. student in Computer Engineering",
+      "2025 - present"
+    ],
+    [
+      "New York University",
+      "M.S. in Computer Engineering",
+      "2023 - 2025"
+    ],
+    [
+      "University of Kentucky",
+      "Exchange in Electrical Engineering",
+      "2021 - 2022"
+    ],
+    [
+      "Beijing University of Technology",
+      "B.S. in Electronic Science and Technology",
+      "2019 - 2023"
+    ]
+  ],
+  "experience": [
+    [
+      "NC State University",
+      "Graduate research assistant",
+      "Research on Monte Carlo sampling with Do Young Eun. Teaching assistant for ECE 209, Computer Systems Programming (Fall 2025).",
+      "Aug 2025 - present"
+    ],
+    [
+      "BioMap",
+      "Algorithm intern",
+      "Implemented masked language modeling and evaluation pipelines for DNA sequence models.",
+      "Dec 2024 - Jan 2026"
+    ],
+    [
+      "AdaSeco",
+      "AI engineer",
+      "Built a customer support chatbot using retrieval-augmented generation.",
+      "Jul 2024 - Sep 2024"
+    ],
+    [
+      "Wissee Inc.",
+      "AI engineer",
+      "Developed a clothing pattern generation workflow using SDXL and ComfyUI.",
+      "May 2024 - Aug 2024"
+    ]
+  ]
+}

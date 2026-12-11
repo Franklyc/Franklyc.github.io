@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$name · Monte Carlo sampling at NC State University</title>
+<meta name="description" content="$role at $school. $focus">
+<meta name="author" content="$name">
+<meta property="og:title" content="$name · Research and publications">
+<meta property="og:description" content="$focus">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(localStorage.getItem('mode')==='dark')document.documentElement.dataset.mode='dark'}catch(e){}</script>
+<script src="assets/site.js" defer></script>
+<script type="application/ld+json">$person</script>
+</head>
+<body id="home">
+<a class="skip" href="#publications">Skip to publications</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#home" aria-label="$name home"><img src="assets/mark.svg" alt="" width="43" height="41"><span>$name</span></a>
+  <nav aria-label="Main">
+    <a class="about-link" href="#about" aria-current="location">About</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a id="resume" href="Lingyun-Chen-CV.pdf" target="_blank" rel="noopener" aria-label="CV (PDF, opens in a new tab)">CV</a>
+  </nav>
+  <button id="theme" class="square" aria-label="Switch to dark mode" title="Toggle color theme" hidden>$moon$sun</button>
+</div></header>
+<main class="wrap">
+  <section id="about" aria-label="About $name">
+    <div class="intro">
+      <h1>$name <span lang="zh-Hans">$chinese</span></h1>
+      <p>I’m a $role at <a href="$school_url">$school</a>, advised by <a href="$advisor_url">Prof. $advisor</a>.</p>
+      <p>$focus</p>
+      <div class="contact" id="contact">
+        <div class="email"><a href="mailto:$email">$mail$email</a><button data-copy="email" aria-label="Copy email address" class="square" title="Copy email" hidden>$copy</button></div>
+        <a href="$github">$git GitHub</a><a href="$linkedin">$linkedin_icon LinkedIn</a>
+      </div>
+    </div>
+    <figure class="sampler">
+      <div class="frame">
+        <img src="assets/density.svg" alt="Density contours of a distribution with two peaks" width="540" height="320">
+        <canvas width="1080" height="640" aria-label="A simulated Markov chain exploring two peaks. The orange dot marks the current position."></canvas>
+      </div>
+      <figcaption>
+        <button id="replay" hidden>$play<span>Replay</span></button>
+        <button id="experiment" hidden><span>Metropolis sampling</span>$info</button>
+        <noscript>Two peaks of a Gaussian mixture</noscript>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="block" id="publications">
+    <div class="heading"><h2>Publications</h2>
+      <div class="filters" role="group" aria-label="Show publications" hidden>
+        <button id="featured" aria-pressed="true">Selected</button><button id="all" aria-pressed="false">All ($total)</button>
+      </div>
+    </div>
+    <div class="papers">$papers</div>
+    <div class="pub-bottom"><a href="publications.bib" download>$download Download all BibTeX</a></div>
+  </section>
+  <section class="block" id="projects">
+    <div class="heading"><h2>Projects</h2></div>
+    <div class="projects">$projects</div>
+  </section>
+</main><template id="bio-text">$bio</template>
+<footer class="wrap">
+  <span>$name <span class="dot">·</span> $location</span>
+  <div><button id="bio" hidden>$copy Short bio</button><a href="Lingyun-Chen-CV.pdf" download>$download CV (PDF)</a></div>
+</footer>
+<dialog id="text-dialog" aria-labelledby="dialog-label">
+  <div class="heading"><h2 id="dialog-label">BibTeX</h2><button class="square close" aria-label="Close">$close</button></div>
+  <pre tabindex="0" id="export"></pre>
+  <div class="actions"><button class="primary" data-copy="export">$copy Copy</button><a id="bib-link" href="publications.bib" download>$download Download .bib</a></div>
+</dialog>
+<dialog id="lab" aria-labelledby="lab-title">
+  <div class="heading"><h2 id="lab-title">How far should a sampler jump?</h2><button class="square close" aria-label="Close">$close</button></div>
+  <p>Each step proposes a random jump. The sampler always accepts a move to higher density. It sometimes accepts a move to lower density, which lets it cross between peaks.</p>
+  <div class="frame"><img src="assets/density.svg" alt="" width="540" height="320"><canvas width="1080" height="640" aria-label="One chain simulated at the selected jump scale"></canvas></div>
+  <div class="controls"><label for="scale">Jump scale <output for="scale" id="scale-label"></output></label><input type="range" id="scale" min="4" max="140" step="2" value="34"><button id="random">$refresh New run</button></div>
+  <p class="readout" aria-live="polite"></p>
+  <p class="hint">Try small jumps, then large ones. Small jumps can keep the chain near one peak. Large jumps often land in unlikely places and get rejected. The same random draws are reused until you choose New run.</p>
+  <p class="note">Random-walk Metropolis on a Gaussian mixture. This teaching example uses no history feedback. The papers below explore what changes when we add it.</p>
+</dialog>
+<div id="notice" role="status"></div>
+</body>
+</html>

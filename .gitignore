@@ -3,3 +3,7 @@
 *.docx
 *.pdf
 resume.md
+!/Lingyun-Chen-CV.pdf
+__pycache__/
+*.pyc
+.venv/
